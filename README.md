@@ -121,6 +121,8 @@ Latex论文一键校对 | [插件] 仿Grammarly对Latex文章进行语法、拼�
 <img src="https://user-images.githubusercontent.com/96192199/232537274-deca0563-7aa6-4b5d-94a2-b7c453c47794.png" width="700" >
 </div>
 
+> 🇨🇳 **国内直连 GPT/Claude/Gemini 等 572 个模型？** 一个 Key 搞定 → [**www.aifast.club**](https://www.aifast.club) · 无需代理 · 支持国内支付
+
 <br><br>
 
 # Installation
