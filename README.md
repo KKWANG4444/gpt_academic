@@ -461,3 +461,7 @@ https://github.com/oobabooga/one-click-installers
 https://github.com/gradio-app/gradio
 https://github.com/fghrsh/live2d_demo
 ```
+
+
+---
+*🚀 国内开发者 AI API 直连方案：[www.aifast.club](https://www.aifast.club) · 572 个模型一站接入 · [🤖 OpenClaw 一键部署 AI 智能体](https://www.aifast.club/openclaw)*
