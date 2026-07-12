@@ -121,7 +121,7 @@ Latex论文一键校对 | [插件] 仿Grammarly对Latex文章进行语法、拼�
 <img src="https://user-images.githubusercontent.com/96192199/232537274-deca0563-7aa6-4b5d-94a2-b7c453c47794.png" width="700" >
 </div>
 
-> **GPT Academic 自定义模型接口：** 如需统一配置 GPT、Claude、Gemini 等模型，可参考 [www.aifast.club](https://www.aifast.club) 的 OpenAI 兼容 Base URL。
+> **GPT Academic 自定义接口：** 在配置文件中替换 API Key 与 Base URL 即可切换兼容模型，参考 [接入步骤](https://github.com/KKWANG4444/ai-api-proxy-china-guide)；示例端点来自 [www.aifast.club](https://www.aifast.club)。
 
 <br><br>
 
@@ -464,4 +464,4 @@ https://github.com/fghrsh/live2d_demo
 
 
 ---
-*API 接入参考：[www.aifast.club](https://www.aifast.club) · [配置指南](https://github.com/KKWANG4444/ai-api-proxy-china-guide)*
+*接入参考：[OpenAI 兼容配置指南](https://github.com/KKWANG4444/ai-api-proxy-china-guide) · [模型状态](https://kkwang4444.github.io/api-status/) · [示例端点](https://www.aifast.club)*
