@@ -121,7 +121,7 @@ Latex论文一键校对 | [插件] 仿Grammarly对Latex文章进行语法、拼�
 <img src="https://user-images.githubusercontent.com/96192199/232537274-deca0563-7aa6-4b5d-94a2-b7c453c47794.png" width="700" >
 </div>
 
-> 🇨🇳 **国内直连 GPT/Claude/Gemini 等 572 个模型？** 一个 Key 搞定 → [**www.aifast.club**](https://www.aifast.club) · 无需代理 · 支持国内支付
+> **GPT Academic 自定义模型接口：** 如需统一配置 GPT、Claude、Gemini 等模型，可参考 [www.aifast.club](https://www.aifast.club) 的 OpenAI 兼容 Base URL。
 
 <br><br>
 
@@ -464,4 +464,4 @@ https://github.com/fghrsh/live2d_demo
 
 
 ---
-*🚀 国内开发者 AI API 直连方案：[www.aifast.club](https://www.aifast.club) · 572 个模型一站接入 · [🤖 OpenClaw 一键部署 AI 智能体](https://www.aifast.club/openclaw)*
+*API 接入参考：[www.aifast.club](https://www.aifast.club) · [配置指南](https://github.com/KKWANG4444/ai-api-proxy-china-guide)*
